@@ -1,0 +1,23 @@
+.sidebar{
+    position: fixed;
+    /* height: 76px; */
+    top: 57px;
+    left: 0px;
+    bottom: 0px;
+    width: 90px;
+    /* background: #000; */
+       display: flex;
+       flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.img{
+ 
+
+}
+
+.sidebar img{
+    /* width:60px; */
+   height: 24px;
+}

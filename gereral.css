@@ -1,0 +1,17 @@
+body{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+    height: 500%;
+    /* background-color: black; */
+    /* padding-top: 57px; */
+    margin-bottom: 900px;
+    margin-top: 70px;
+        margin-left: 100px;
+
+}
+
+p{
+    margin-top: 0;
+    margin-bottom: 0;
+}
